@@ -1,0 +1,70 @@
+/* Horizonte Livre Turismo — complementa o Bootstrap 5.3 */
+:root{--mar:#0b5e7e;--mar-esc:#083d54;--sol:#ffb627;--ceu:#eef6f9;--tinta:#16252d;
+ --bs-primary:#0b5e7e;--bs-primary-rgb:11,94,126;--bs-link-color:#0b5e7e;--bs-link-color-rgb:11,94,126;
+ --bs-link-hover-color:#083d54;--bs-body-color:#16252d;--bs-body-font-family:'Public Sans',system-ui,sans-serif}
+body{background:var(--ceu)}
+h1,h2,h3,.marca{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;letter-spacing:-.02em}
+main h1{margin-bottom:1.25rem}
+.btn-primary{--bs-btn-bg:var(--mar);--bs-btn-border-color:var(--mar);--bs-btn-hover-bg:var(--mar-esc);--bs-btn-hover-border-color:var(--mar-esc);--bs-btn-active-bg:var(--mar-esc);--bs-btn-active-border-color:var(--mar-esc)}
+.btn-warning{--bs-btn-bg:var(--sol);--bs-btn-border-color:var(--sol);--bs-btn-hover-bg:#f0a400;--bs-btn-hover-border-color:#f0a400;font-weight:600}
+.btn:focus-visible,a:focus-visible,.form-control:focus,.form-select:focus{outline:3px solid var(--sol);outline-offset:2px;box-shadow:none}
+form .btn.w-100{margin-top:1rem}
+.topo{background:#fff;border-bottom:3px solid var(--sol)}
+.marca{color:var(--mar)!important;font-size:1.45rem}
+.topo .nav-link.active{color:var(--mar);font-weight:600;box-shadow:inset 0 -3px var(--sol)}
+
+/* Hero: horizonte (mar embaixo, céu em cima, sol na linha do horizonte) */
+.hero{color:#fff;padding:6rem 0 7rem;background:
+ radial-gradient(circle at 78% 82%,var(--sol) 0 7%,rgba(255,182,39,.35) 7.5% 14%,transparent 15%),
+ linear-gradient(180deg,#0b5e7e 0 70%,#083d54 70%)}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.8rem);max-width:15ch;line-height:1.05}
+.hero p{font-size:1.15rem;max-width:50ch}
+.hero .btn{padding:.75rem 1.5rem;margin:.25rem .5rem .25rem 0}
+
+/* Cartões de pacote */
+.cartao-pacote{display:flex;flex-direction:column;height:100%;background:#fff;border-radius:1rem;overflow:hidden;color:inherit;text-decoration:none;border:1px solid #d7e5ea}
+.cartao-pacote:hover{border-color:var(--mar);color:inherit}
+.pacote-topo{min-height:6.5rem;display:flex;align-items:flex-end;padding:.9rem 1rem;color:#fff;font:700 1.3rem 'Bricolage Grotesque',sans-serif}
+.g0{background:linear-gradient(135deg,#0b5e7e,#4fa9c0)}.g1{background:linear-gradient(135deg,#b45f06,#ffb627);color:#2b1a00}
+.g2{background:linear-gradient(135deg,#1c6b55,#79c2a3)}.g3{background:linear-gradient(135deg,#083d54,#3a7ea6)}
+.pacote-corpo{display:flex;flex-direction:column;gap:.2rem;padding:1rem;flex:1}
+.pacote-titulo{font-size:1.05rem}
+.pacote-preco{margin-top:auto;padding-top:.75rem;font-size:1.4rem;font-weight:700;color:var(--mar)}
+
+/* Home */
+.passos{counter-reset:p;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem}
+.passos li{counter-increment:p}
+.passos li::before{content:counter(p);display:grid;place-items:center;width:2.2rem;height:2.2rem;margin-bottom:.6rem;border-radius:50%;background:var(--sol);font-weight:700}
+.passos strong{display:block}
+.faixa{background:#fff}
+.pagamento{background:var(--mar-esc);color:#fff;padding:3rem 0}
+.pagamento h2{color:#fff}
+.pagamento strong{display:block;font-size:1.15rem;color:var(--sol)}
+
+/* Listagem e detalhe */
+.busca{display:flex;gap:.5rem;max-width:560px}
+.filtros{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.25rem 0 2rem}
+.filtros a{padding:.35rem .9rem;border:1px solid #b9d0d8;border-radius:2rem;background:#fff;text-decoration:none;font-size:.9rem}
+.filtros a[aria-current]{background:var(--mar);border-color:var(--mar);color:#fff}
+.trilha{color:#5b6e77;font-size:.9rem}
+.pacote-meta{color:#5b6e77}
+.preco-grande{font-size:2.1rem;font-weight:700;color:var(--mar);margin-bottom:.25rem}
+.preco-grande small{font-size:.9rem;font-weight:400;color:#5b6e77}
+article h2{margin-top:2rem;font-size:1.4rem}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:576px){.duas{grid-template-columns:1fr}}
+.vazio{color:#5b6e77;padding:1rem 0}
+.intro{font-size:1.15rem;color:#5b6e77}
+
+/* Serviços */
+.servicos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-bottom:2.5rem}
+.servicos>div{background:#fff;border:1px solid #d7e5ea;border-left:4px solid var(--sol);border-radius:.75rem;padding:1rem 1.1rem}
+.servicos dt{font-family:'Bricolage Grotesque',sans-serif;font-size:1.1rem}
+.servicos dd{margin:.25rem 0 0;color:#46585f}
+
+/* Painel */
+.acoes{white-space:nowrap}.acoes form{display:inline}.acoes>*{margin-right:.75rem}
+.status-form{display:flex;gap:.5rem}.status-form select{width:auto}
+
+.rodape{background:var(--mar-esc);color:#d6e6ec}
+.rodape a{color:#fff}.rodape .marca{color:#fff!important}
